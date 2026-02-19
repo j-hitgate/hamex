@@ -1,0 +1,67 @@
+body { margin: 0; }
+[hidden] { display: none !important; }
+
+.container {
+    --accent: 250, 75, 65;
+    --back: 35, 40, 50;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 5rem;
+    background-color: rgb(var(--back));
+    border-bottom: 1px solid gray;
+    font-weight: bold;
+}
+
+nav > a {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+nav > a:active {
+    transform: scale(0.9);
+}
+
+nav input {
+    border: 1px solid gray;
+    border-radius: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    outline: none;
+    background-color: rgb(var(--back));
+    color: white;
+}
+
+nav button {
+    background-color: rgb(var(--accent));
+    border-radius: 0.5rem;
+    margin-left: 0.5rem;
+    padding: 0.3rem 0.9rem;
+    color: white;
+    font-size: 1.2rem;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(var(--accent), 0.3);
+    transition: 50ms ease-out;
+}
+
+nav button:active {
+    transform: scale(0.9);
+}
+
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(var(--color));
+    font-size: 5rem;
+    font-weight: bold;
+}

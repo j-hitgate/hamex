@@ -1,0 +1,15 @@
+#c.container {
+    border-top: 1px dotted gainsboro;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+}
+
+#c.title {
+    display: inline-block;
+    margin-bottom: 0.6rem;
+}
+
+#c.list > li {
+    list-style-type: none;
+    margin-bottom: 0.3rem;
+}

@@ -1,0 +1,49 @@
+#c.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 2rem;
+    border-bottom: 1px solid rgba(var(--text-color), 0.2);
+}
+
+#c.title {
+    color: rgb(var(--accent));
+}
+
+#c.container > div > *:not(:last-child) {
+    margin-right: 1rem;
+}
+
+#c.drop-field {
+    border: 1px solid rgba(var(--text-color), 0.2);
+    outline: none;
+    border-radius: 0.4rem;
+    width: 4rem;
+    height: 3rem;
+    padding: 0 0.5rem;
+    color: rgb(var(--text-color));
+    background-color: rgb(var(--back-color));
+    font-size: 1.2rem;
+}
+
+#c.btn {
+    border-radius: 1rem;
+    padding: 0.5rem;
+    width: 3rem;
+    height: 3rem;
+    color: rgb(var(--text-color));
+    background-color: rgb(var(--back-color));
+    font-size: 1.2rem;
+    outline: none;
+    cursor: pointer;
+    border: none;
+    transition: 50ms ease-out;
+}
+
+#c.btn:hover {
+    background-color: rgba(var(--text-color), 0.1);
+}
+
+#c.btn:active {
+    transform: scale(0.9);
+}

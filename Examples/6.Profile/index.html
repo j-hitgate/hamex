@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+
+    <script type="module" src="main.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section data-h-event="now" data-h-comp="profile.js" class="page">
+
+        <div class="block">
+            <b data-h-pass class="title">User info</b>
+
+            <span class="label">Name</span>
+            <input type="text" class="field">
+
+            <span class="label">Age</span>
+            <input type="text" class="field">
+            
+            <span class="label">Email</span>
+            <input type="email" class="field">
+            
+            <button class="btn">Save</button>
+        </div>
+        
+        <div data-h-event="mouseover" data-h-comp="password-form.js" class="block">
+            <b data-h-pass class="title">Change password</b>
+            
+            <span class="label">New password</span>
+            <input type="text" class="field">
+            <span class="err-label" hidden>
+                Password is less than 6 symbols
+            </span>
+            
+            <span class="label">Repead password</span>
+            <input type="text" class="field">
+            <span class="err-label" hidden>
+                Passwords do not match
+            </span>
+            
+            <div>Save</div>
+        </div>
+
+    </section>
+</body>
+</html>
